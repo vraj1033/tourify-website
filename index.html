@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tourify Holidays – Premium Travel Packages & Visa Assistance. Vietnam, Thailand, Singapore, Kerala, Azerbaijan, Kedarnath. USA Visa, Tourist Visa, Business Visa." />
+  <title>Tourify Holidays – Explore the World with Confidence</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div id="scrollProgress"></div>
+
+  <!-- ====================================================
+       NAVBAR
+  ==================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="images/logo.jpeg" alt="Tourify Holidays" />
+        <span>Tourify Holidays</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link">Home</a></li>
+        <li><a href="#packages" class="nav-link">Packages</a></li>
+        <li><a href="#visa"     class="nav-link">Visa</a></li>
+        <li><a href="#gallery"  class="nav-link">Gallery</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20book%20a%20trip"
+         class="nav-book-btn" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> Book Now
+      </a>
+    </div>
+  </nav>
+
+  <!-- ====================================================
+       HERO – 4K cinematic video background
+  ==================================================== -->
+  <section class="hero" id="home">
+
+    <div class="hero-video-wrap">
+      <!--
+        .hero-video-inner  ← CSS zoom animation lives HERE (compositor layer)
+        <video>            ← video decode lives HERE (separate GPU layer)
+        Separating them = zero recomposition per frame = silky 60 fps
+      -->
+      <div class="hero-video-inner">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay muted loop playsinline preload="auto"
+          poster="images/packages/vietnam package.jpeg"
+        >
+          <source src="https://videos.pexels.com/video-files/1851190/1851190-hd_1920_1080_25fps.mp4" type="video/mp4" />
+          <source src="https://videos.pexels.com/video-files/3571264/3571264-hd_1920_1080_25fps.mp4" type="video/mp4" />
+          <source src="https://videos.pexels.com/video-files/2169880/2169880-hd_1920_1080_30fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span>Your Trusted Travel Partner</span>
+      </p>
+      <h1 class="hero-heading">
+        <span class="hero-line-1">Explore the World</span>
+        <span class="hero-line-2 gold-word">with Confidence</span>
+      </h1>
+      <p class="hero-sub">
+        Premium Travel Packages <span>•</span> Visa Assistance <span>•</span> Trusted Experts
+      </p>
+      <div class="hero-btns">
+        <a href="#packages" class="btn btn-gold">
+          <i class="fa-solid fa-suitcase"></i> View Packages
+        </a>
+        <a
+          href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20travel%20packages"
+          class="btn btn-wa"
+          target="_blank" rel="noopener"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" id="scrollCue">
+      <span class="scroll-cue-text">Scroll</span>
+      <div class="scroll-cue-line">
+        <div class="scroll-cue-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       TRUST BAR
+  ==================================================== -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-grid">
+
+        <div class="trust-item" data-aos="fade-up" data-aos-delay="0">
+          <div class="trust-icon-box"><i class="fa-solid fa-users"></i></div>
+          <div class="trust-copy">
+            <div class="trust-num-line">
+              <span class="trust-num" data-target="1000">0</span>
+              <span class="trust-suffix">+</span>
+            </div>
+            <p class="trust-label">Happy Clients</p>
+          </div>
+        </div>
+
+        <div class="trust-item" data-aos="fade-up" data-aos-delay="80">
+          <div class="trust-icon-box"><i class="fa-solid fa-passport"></i></div>
+          <div class="trust-copy">
+            <div class="trust-num-line">
+              <span class="trust-num" data-target="95">0</span>
+              <span class="trust-suffix">%</span>
+            </div>
+            <p class="trust-label">Visa Success Rate</p>
+          </div>
+        </div>
+
+        <div class="trust-item" data-aos="fade-up" data-aos-delay="160">
+          <div class="trust-icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="trust-copy">
+            <div class="trust-num-line">
+              <span class="trust-num" data-target="5">0</span>
+              <span class="trust-suffix">+</span>
+            </div>
+            <p class="trust-label">Years of Trust</p>
+          </div>
+        </div>
+
+        <div class="trust-item" data-aos="fade-up" data-aos-delay="240">
+          <div class="trust-icon-box"><i class="fa-solid fa-headset"></i></div>
+          <div class="trust-copy">
+            <div class="trust-num-line">
+              <span class="trust-num" data-target="0" data-text="24/7">24/7</span>
+            </div>
+            <p class="trust-label">Support Available</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       HOW IT WORKS
+  ==================================================== -->
+  <section class="process-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow">Simple Process</span>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">From dream destination to boarding pass — in 3 simple steps</p>
+      </div>
+      <div class="process-steps">
+
+        <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+          <div class="process-num">01</div>
+          <div class="process-icon"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+          <h4>Choose Your Destination</h4>
+          <p>Browse our curated packages or tell us your dream destination. We match the perfect itinerary to your budget and travel dates.</p>
+        </div>
+
+        <div class="process-line" data-aos="fade-up" data-aos-delay="60"></div>
+
+        <div class="process-step" data-aos="fade-up" data-aos-delay="120">
+          <div class="process-num">02</div>
+          <div class="process-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+          <h4>We Handle Everything</h4>
+          <p>Visas, hotels, flights, and transfers — our experts manage every detail so you don't have to worry about a single thing.</p>
+        </div>
+
+        <div class="process-line" data-aos="fade-up" data-aos-delay="180"></div>
+
+        <div class="process-step" data-aos="fade-up" data-aos-delay="240">
+          <div class="process-num">03</div>
+          <div class="process-icon"><i class="fa-solid fa-plane-departure"></i></div>
+          <h4>Enjoy Your Journey</h4>
+          <p>Pack your bags and travel with complete peace of mind. We're available 24/7 throughout your trip for any support you need.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FEATURED PACKAGES
+  ==================================================== -->
+  <section class="packages-section" id="packages">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow">Our Packages</span>
+        <h2 class="section-title">Featured Travel Packages</h2>
+        <p class="section-sub">Handpicked destinations crafted for unforgettable journeys</p>
+      </div>
+
+      <div class="pkg-carousel">
+        <div class="pkg-scroll-outer" id="pkgOuter">
+          <div class="pkg-track" id="pkgTrack">
+
+          <!-- Vietnam -->
+          <div class="pkg-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="pkg-img">
+              <img src="images/packages/vietnam package.jpeg" alt="Vietnam Package" loading="lazy" />
+              <span class="pkg-badge">Popular</span>
+              <div class="pkg-img-overlay">
+                <ul class="pkg-highlights">
+                  <li><i class="fa-solid fa-hotel"></i> 4-Star Hotels Included</li>
+                  <li><i class="fa-solid fa-van-shuttle"></i> All Airport Transfers</li>
+                  <li><i class="fa-solid fa-binoculars"></i> Guided Sightseeing</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-meta-row">
+                <h3 class="pkg-dest">Vietnam</h3>
+                <div class="pkg-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+              </div>
+              <p class="pkg-dur"><i class="fa-regular fa-clock"></i> 6 Nights / 7 Days</p>
+              <p class="pkg-desc">Explore the emerald waters of Ha Long Bay, lantern-lit streets of Hoi An &amp; vibrant Hanoi — an unforgettable Southeast Asian escape.</p>
+              <div class="pkg-tags">
+                <span><i class="fa-solid fa-hotel"></i> Hotel</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-bus"></i> Transport</span>
+              </div>
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20Vietnam%20Package"
+                 class="pkg-btn" target="_blank" rel="noopener">
+                Enquire Now <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Thailand -->
+          <div class="pkg-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="pkg-img">
+              <img src="images/packages/thailand package.jpeg" alt="Thailand Package" loading="lazy" />
+              <span class="pkg-badge">Bestseller</span>
+              <div class="pkg-img-overlay">
+                <ul class="pkg-highlights">
+                  <li><i class="fa-solid fa-umbrella-beach"></i> Beach Resort Stay</li>
+                  <li><i class="fa-solid fa-van-shuttle"></i> All Transfers</li>
+                  <li><i class="fa-solid fa-utensils"></i> Daily Breakfast</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-meta-row">
+                <h3 class="pkg-dest">Thailand</h3>
+                <div class="pkg-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+              </div>
+              <p class="pkg-dur"><i class="fa-regular fa-clock"></i> 5 Nights / 6 Days</p>
+              <p class="pkg-desc">Sun-kissed beaches of Phuket, golden temples of Bangkok &amp; vibrant floating markets — Thailand's magic in one curated journey.</p>
+              <div class="pkg-tags">
+                <span><i class="fa-solid fa-hotel"></i> Resort</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-bus"></i> Transport</span>
+              </div>
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20Thailand%20Package"
+                 class="pkg-btn" target="_blank" rel="noopener">
+                Enquire Now <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Singapore -->
+          <div class="pkg-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="pkg-img">
+              <img src="images/packages/singapore package.jpeg" alt="Singapore Package" loading="lazy" />
+              <div class="pkg-img-overlay">
+                <ul class="pkg-highlights">
+                  <li><i class="fa-solid fa-hotel"></i> Premium City Hotels</li>
+                  <li><i class="fa-solid fa-star"></i> Sentosa Island Tour</li>
+                  <li><i class="fa-solid fa-binoculars"></i> Gardens by the Bay</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-meta-row">
+                <h3 class="pkg-dest">Singapore</h3>
+                <div class="pkg-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+              </div>
+              <p class="pkg-dur"><i class="fa-regular fa-clock"></i> 4 Nights / 5 Days</p>
+              <p class="pkg-desc">Iconic Marina Bay Sands skyline, Gardens by the Bay, Sentosa Island thrills &amp; world-class shopping — the Lion City at its finest.</p>
+              <div class="pkg-tags">
+                <span><i class="fa-solid fa-hotel"></i> Hotel</span>
+                <span><i class="fa-solid fa-ticket"></i> Activities</span>
+                <span><i class="fa-solid fa-bus"></i> Transport</span>
+              </div>
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20Singapore%20Package"
+                 class="pkg-btn" target="_blank" rel="noopener">
+                Enquire Now <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kerala -->
+          <div class="pkg-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="pkg-img">
+              <img src="images/packages/kerala package.jpeg" alt="Kerala Package" loading="lazy" />
+              <div class="pkg-img-overlay">
+                <ul class="pkg-highlights">
+                  <li><i class="fa-solid fa-ship"></i> Houseboat Stay</li>
+                  <li><i class="fa-solid fa-utensils"></i> All Meals Included</li>
+                  <li><i class="fa-solid fa-person-hiking"></i> Nature Trails</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-meta-row">
+                <h3 class="pkg-dest">Kerala</h3>
+                <div class="pkg-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+              </div>
+              <p class="pkg-dur"><i class="fa-regular fa-clock"></i> 5 Nights / 6 Days</p>
+              <p class="pkg-desc">Drift through tranquil backwaters on a houseboat, explore Munnar's misty tea gardens &amp; unwind on Kovalam's golden shores.</p>
+              <div class="pkg-tags">
+                <span><i class="fa-solid fa-ship"></i> Houseboat</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-leaf"></i> Nature</span>
+              </div>
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20Kerala%20Package"
+                 class="pkg-btn" target="_blank" rel="noopener">
+                Enquire Now <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Azerbaijan -->
+          <div class="pkg-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="pkg-img">
+              <img src="images/packages/azerbaijan package.jpeg" alt="Azerbaijan Package" loading="lazy" />
+              <span class="pkg-badge pkg-badge--new">New</span>
+              <div class="pkg-img-overlay">
+                <ul class="pkg-highlights">
+                  <li><i class="fa-solid fa-hotel"></i> 4-Star Hotels</li>
+                  <li><i class="fa-solid fa-passport"></i> Visa Support Included</li>
+                  <li><i class="fa-solid fa-van-shuttle"></i> All Transfers</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-meta-row">
+                <h3 class="pkg-dest">Azerbaijan</h3>
+                <div class="pkg-rating"><i class="fa-solid fa-star"></i> 4.7</div>
+              </div>
+              <p class="pkg-dur"><i class="fa-regular fa-clock"></i> 6 Nights / 7 Days</p>
+              <p class="pkg-desc">Walk through Baku's ancient Old City, witness the eternal Yanar Dag flame &amp; discover the mystique of the Silk Road heritage.</p>
+              <div class="pkg-tags">
+                <span><i class="fa-solid fa-hotel"></i> Hotel</span>
+                <span><i class="fa-solid fa-passport"></i> Visa</span>
+                <span><i class="fa-solid fa-bus"></i> Transport</span>
+              </div>
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20Azerbaijan%20Package"
+                 class="pkg-btn" target="_blank" rel="noopener">
+                Enquire Now <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kedarnath -->
+          <div class="pkg-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="pkg-img">
+              <img src="images/packages/kedarnath package.jpeg" alt="Kedarnath Package" loading="lazy" />
+              <div class="pkg-img-overlay">
+                <ul class="pkg-highlights">
+                  <li><i class="fa-solid fa-campground"></i> Mountain Camp Stays</li>
+                  <li><i class="fa-solid fa-person-hiking"></i> Expert-Guided Trek</li>
+                  <li><i class="fa-solid fa-utensils"></i> All Meals Included</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-meta-row">
+                <h3 class="pkg-dest">Kedarnath</h3>
+                <div class="pkg-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+              </div>
+              <p class="pkg-dur"><i class="fa-regular fa-clock"></i> 4 Nights / 5 Days</p>
+              <p class="pkg-desc">A sacred Himalayan pilgrimage to one of the 12 Jyotirlingas — towering peaks, glacial rivers &amp; a journey that transforms the soul.</p>
+              <div class="pkg-tags">
+                <span><i class="fa-solid fa-campground"></i> Camps</span>
+                <span><i class="fa-solid fa-utensils"></i> Meals</span>
+                <span><i class="fa-solid fa-mountain"></i> Trekking</span>
+              </div>
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20Kedarnath%20Package"
+                 class="pkg-btn" target="_blank" rel="noopener">
+                Enquire Now <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          </div>
+        </div>
+        <button class="pkg-arrow pkg-arrow--prev" id="pkgPrev" aria-label="Previous package">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="pkg-arrow pkg-arrow--next" id="pkgNext" aria-label="Next package">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="pkg-carousel-foot">
+        <div class="scroll-dots" id="pkgDots"></div>
+        <span class="pkg-counter" id="pkgCounter">1 / 6</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       BUSINESS TRIPS
+  ==================================================== -->
+  <section class="biz-section" id="business">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow section-eyebrow--inv">Corporate Travel</span>
+        <h2 class="section-title section-title--inv">Business Trip Packages</h2>
+        <p class="section-sub section-sub--inv">Tailored corporate travel solutions — visa, stays & logistics, all handled.</p>
+      </div>
+
+      <div class="biz-cards">
+
+        <!-- Card 1: China Business Trip -->
+        <div class="biz-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="biz-img-wrap">
+            <img src="images/business trip/china business trip.jpeg" alt="China Business Trip" loading="lazy" />
+            <span class="biz-country-badge"><i class="fa-solid fa-location-dot"></i> China</span>
+          </div>
+          <div class="biz-content">
+            <div class="biz-tag-row">
+              <span class="biz-tag"><i class="fa-solid fa-briefcase"></i> Business Package</span>
+              <span class="biz-duration"><i class="fa-regular fa-clock"></i> 5 Nights / 6 Days</span>
+            </div>
+            <h3 class="biz-title">China Business Trip</h3>
+            <p class="biz-desc">The complete corporate travel solution for professionals visiting China's major trade & business hubs. From visa facilitation to 5-star hotels and seamless ground transportation — every detail is handled by our expert team.</p>
+            <ul class="biz-features">
+              <li><i class="fa-solid fa-passport"></i> Business Visa Assistance</li>
+              <li><i class="fa-solid fa-hotel"></i> 4-Star Business Hotels</li>
+              <li><i class="fa-solid fa-van-shuttle"></i> Airport & City Transfers</li>
+              <li><i class="fa-solid fa-utensils"></i> Daily Breakfast Included</li>
+              <li><i class="fa-solid fa-wifi"></i> High-Speed Wi-Fi</li>
+              <li><i class="fa-solid fa-headset"></i> 24/7 Travel Support</li>
+            </ul>
+            <div class="biz-actions">
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20China%20Business%20Trip"
+                 class="btn btn-gold" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i> Enquire Now
+              </a>
+              <span class="biz-note"><i class="fa-solid fa-sliders"></i> Fully Customisable</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: China Trip -->
+        <div class="biz-card biz-card--reverse" data-aos="fade-up" data-aos-delay="80">
+          <div class="biz-img-wrap">
+            <img src="images/business trip/china trip.jpeg" alt="China Trip" loading="lazy" />
+            <span class="biz-country-badge"><i class="fa-solid fa-location-dot"></i> China</span>
+          </div>
+          <div class="biz-content">
+            <div class="biz-tag-row">
+              <span class="biz-tag"><i class="fa-solid fa-plane"></i> Corporate Travel</span>
+              <span class="biz-duration"><i class="fa-regular fa-clock"></i> 7 Nights / 8 Days</span>
+            </div>
+            <h3 class="biz-title">China Trade & Exploration</h3>
+            <p class="biz-desc">Explore China's iconic trade cities — Shanghai, Beijing & Guangzhou — with a curated itinerary built for business travellers. Factory visits, trade fairs, and sightseeing, all in one seamless package.</p>
+            <ul class="biz-features">
+              <li><i class="fa-solid fa-passport"></i> Visa Processing Included</li>
+              <li><i class="fa-solid fa-hotel"></i> Premium City Hotels</li>
+              <li><i class="fa-solid fa-industry"></i> Factory & Trade Hub Visits</li>
+              <li><i class="fa-solid fa-car-side"></i> Private Chauffeur Service</li>
+              <li><i class="fa-solid fa-language"></i> Interpreter Available</li>
+              <li><i class="fa-solid fa-headset"></i> 24/7 Travel Support</li>
+            </ul>
+            <div class="biz-actions">
+              <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20China%20Trip"
+                 class="btn btn-gold" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i> Enquire Now
+              </a>
+              <span class="biz-note"><i class="fa-solid fa-users"></i> Group Discounts Available</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom custom-quote strip -->
+      <div class="biz-cta" data-aos="fade-up" data-aos-delay="80">
+        <i class="fa-solid fa-handshake"></i>
+        <div>
+          <h4>Need a custom corporate travel plan?</h4>
+          <p>We design tailored packages for individuals, teams &amp; delegations of any size.</p>
+        </div>
+        <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20need%20a%20custom%20corporate%20travel%20plan"
+           class="btn btn-gold" target="_blank" rel="noopener">
+          Get Custom Quote
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================
+       VISA SERVICES
+  ==================================================== -->
+  <section class="visa-section" id="visa">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow">Visa Services</span>
+        <h2 class="section-title">Expert Visa Assistance</h2>
+        <p class="section-sub">High success rate. Fast processing. Zero stress.</p>
+      </div>
+
+      <!-- Premium feature block -->
+      <div class="visa-feature" data-aos="fade-up" data-aos-delay="60">
+        <div class="visa-feat-img">
+          <img src="images/visa services/usa visa slot booking.jpeg" alt="USA Visa Slot Booking" loading="lazy" />
+          <span class="visa-feat-stamp">
+            <i class="fa-solid fa-circle-check"></i> Official Slot Booking
+          </span>
+        </div>
+        <div class="visa-feat-text">
+          <div class="visa-feat-tag">
+            <i class="fa-solid fa-shield-halved"></i> Certified Visa Experts
+          </div>
+          <h3>We Handle Every Step of Your Visa Journey</h3>
+          <p>From document preparation to appointment booking, our certified experts manage the entire process — so you focus on packing while we ensure your visa gets approved.</p>
+          <ul class="visa-checklist">
+            <li><i class="fa-solid fa-check"></i> Complete Document Review &amp; Preparation</li>
+            <li><i class="fa-solid fa-check"></i> Official Consulate Appointment Booking</li>
+            <li><i class="fa-solid fa-check"></i> Application Filing &amp; Quality Check</li>
+            <li><i class="fa-solid fa-check"></i> Real-time Status Tracking &amp; Follow-up</li>
+          </ul>
+          <div class="visa-stats">
+            <div class="visa-stat">
+              <span class="visa-stat-num">98%</span>
+              <span class="visa-stat-lbl">Approval Rate</span>
+            </div>
+            <div class="visa-stat-div"></div>
+            <div class="visa-stat">
+              <span class="visa-stat-num">500+</span>
+              <span class="visa-stat-lbl">Visas Processed</span>
+            </div>
+            <div class="visa-stat-div"></div>
+            <div class="visa-stat">
+              <span class="visa-stat-num">20+</span>
+              <span class="visa-stat-lbl">Countries</span>
+            </div>
+          </div>
+          <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20need%20visa%20assistance"
+             class="btn btn-gold" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Get Visa Help Now
+          </a>
+        </div>
+      </div>
+
+      <!-- Visa type cards -->
+      <div class="visa-grid">
+        <div class="visa-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="visa-card-top">
+            <div class="visa-icon"><i class="fa-solid fa-flag-usa"></i></div>
+            <span class="visa-proc-badge"><i class="fa-regular fa-clock"></i> 3–5 Weeks</span>
+          </div>
+          <h4>USA Visa</h4>
+          <p>B1/B2 Tourist &amp; Business visa with complete interview preparation, document checklist &amp; consulate slot booking.</p>
+          <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20need%20USA%20Visa%20help"
+             class="visa-cta-link" target="_blank">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="visa-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="visa-card-top">
+            <div class="visa-icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+            <span class="visa-proc-badge"><i class="fa-regular fa-clock"></i> 5–10 Days</span>
+          </div>
+          <h4>Tourist Visa</h4>
+          <p>Multiple country visas for Singapore, Thailand, UAE &amp; more — processed quickly and reliably with full support.</p>
+          <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20need%20Tourist%20Visa%20help"
+             class="visa-cta-link" target="_blank">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="visa-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="visa-card-top">
+            <div class="visa-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <span class="visa-proc-badge"><i class="fa-regular fa-clock"></i> 7–14 Days</span>
+          </div>
+          <h4>Business Visa</h4>
+          <p>Corporate travel visas for China, UAE &amp; Europe with invitation letter support and fast-track processing.</p>
+          <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20need%20Business%20Visa%20help"
+             class="visa-cta-link" target="_blank">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="visa-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="visa-card-top">
+            <div class="visa-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <span class="visa-proc-badge"><i class="fa-regular fa-clock"></i> Same Day</span>
+          </div>
+          <h4>Slot Booking</h4>
+          <p>Guaranteed appointment slots at US consulates, European embassies &amp; high-demand visa centres across India.</p>
+          <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20need%20Visa%20Slot%20Booking"
+             class="visa-cta-link" target="_blank">Book Slot <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       SUCCESS STORIES
+  ==================================================== -->
+  <section class="success-section" id="success">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow">Real Results</span>
+        <h2 class="section-title">Visa Approval Success Stories</h2>
+        <p class="section-sub">We don't just promise — we deliver. Real approvals from our clients.</p>
+      </div>
+
+      <div class="success-grid">
+        <div class="success-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="success-img">
+            <img src="images/success story/usa visa.jpeg" alt="USA Visa Approved" loading="lazy" />
+            <span class="success-stamp"><i class="fa-solid fa-circle-check"></i> Visa Approved</span>
+          </div>
+          <div class="success-body">
+            <h4>USA Visa – B2 Tourist</h4>
+            <p>Successful approval for our client. Full support from documentation to interview preparation.</p>
+          </div>
+        </div>
+
+        <div class="success-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="success-img">
+            <img src="images/success story/usa_visa.jpeg" alt="USA Visa Approved" loading="lazy" />
+            <span class="success-stamp"><i class="fa-solid fa-circle-check"></i> Visa Approved</span>
+          </div>
+          <div class="success-body">
+            <h4>USA Visa – Approved</h4>
+            <p>Another successful case — our experts guided every step of the process to approval.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customer Testimonials -->
+      <div class="testi-grid" data-aos="fade-up" data-aos-delay="80">
+
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="testi-text">"Got my USA B2 visa approved in just 3 weeks! Tourify handled every document perfectly. Best travel agency in Vadodara — highly recommended."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">P</div>
+            <div class="testi-info">
+              <strong>Priya Sharma</strong>
+              <span>Vadodara &bull; USA Tourist Visa</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="testi-text">"Our Vietnam trip was absolutely flawless — hotel, transfers, sightseeing all pre-arranged. Tourify made our honeymoon truly unforgettable!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">R</div>
+            <div class="testi-info">
+              <strong>Rahul &amp; Neha Patel</strong>
+              <span>Vadodara &bull; Vietnam Honeymoon</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="testi-text">"China business visa done in record time. The team was professional, responsive and made the entire process stress-free. Will use again for sure!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div class="testi-info">
+              <strong>Amit Desai</strong>
+              <span>Vadodara &bull; China Business Visa</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="success-cta-block" data-aos="fade-up" data-aos-delay="100">
+        <p>Join 1000+ happy travellers — let us plan your next journey</p>
+        <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20visa%20assistance"
+           class="btn btn-gold" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Talk to Our Experts
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       WHY CHOOSE US
+  ==================================================== -->
+  <section class="why-section" id="why">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow section-eyebrow--inv">Why Tourify</span>
+        <h2 class="section-title section-title--inv">Why Choose Us?</h2>
+        <p class="section-sub section-sub--inv">More than an agency — we're your trusted travel partner</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="why-icon"><i class="fa-solid fa-star"></i></div>
+          <h4>Expert Guidance</h4>
+          <p>Experienced consultants who know every destination inside out.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="why-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h4>Fast Process</h4>
+          <p>Quick turnaround on visas and bookings — we value your time.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h4>Trusted by 1000+</h4>
+          <p>Real reviews, verified results, and happy clients across India.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="why-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h4>Hassle-Free</h4>
+          <p>We handle everything — you just pack your bags and enjoy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       CTA BANNER
+  ==================================================== -->
+  <section class="cta-banner">
+    <div class="cta-banner-inner" data-aos="fade-up">
+      <div class="cta-banner-text">
+        <span class="cta-banner-eyebrow">Free Consultation</span>
+        <h2>Ready to Explore the World?</h2>
+        <p>Talk to our experts today — zero hidden costs, personalised itineraries.</p>
+      </div>
+      <div class="cta-banner-actions">
+        <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20a%20free%20travel%20consultation"
+           class="btn btn-gold" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Chat with Expert
+        </a>
+        <a href="tel:+917203019414" class="btn cta-call-btn">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       GALLERY
+  ==================================================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow">Gallery</span>
+        <h2 class="section-title">Moments from Our Journeys</h2>
+        <p class="section-sub">A glimpse into the experiences we create</p>
+      </div>
+
+      <div class="gallery-grid" data-aos="fade-up" data-aos-delay="80">
+        <div class="g-item g-item--tall">
+          <img src="images/packages/vietnam package.jpeg" alt="Vietnam" loading="lazy" />
+          <span class="g-label">Vietnam</span>
+        </div>
+        <div class="g-item">
+          <img src="images/packages/thailand package.jpeg" alt="Thailand" loading="lazy" />
+          <span class="g-label">Thailand</span>
+        </div>
+        <div class="g-item">
+          <img src="images/packages/singapore package.jpeg" alt="Singapore" loading="lazy" />
+          <span class="g-label">Singapore</span>
+        </div>
+        <div class="g-item">
+          <img src="images/packages/kerala package.jpeg" alt="Kerala" loading="lazy" />
+          <span class="g-label">Kerala</span>
+        </div>
+        <div class="g-item">
+          <img src="images/packages/azerbaijan package.jpeg" alt="Azerbaijan" loading="lazy" />
+          <span class="g-label">Azerbaijan</span>
+        </div>
+        <div class="g-item">
+          <img src="images/packages/kedarnath package.jpeg" alt="Kedarnath" loading="lazy" />
+          <span class="g-label">Kedarnath</span>
+        </div>
+        <div class="g-item">
+          <img src="images/business trip/china business trip.jpeg" alt="China" loading="lazy" />
+          <span class="g-label">China</span>
+        </div>
+        <div class="g-item">
+          <img src="images/packages/bali package.jpeg" alt="Bali" loading="lazy" />
+          <span class="g-label">Bali</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       CONTACT
+  ==================================================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-eyebrow">Get in Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-sub">Ready to plan your dream trip? We're just a tap away.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="0">
+          <a href="tel:+917203019414" class="contact-inner">
+            <div class="contact-ico"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <p class="contact-lbl">Call Us</p>
+              <p class="contact-val">+91 7203019414</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="80">
+          <a href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20travel%20packages"
+             class="contact-inner" target="_blank" rel="noopener">
+            <div class="contact-ico contact-ico--wa"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <p class="contact-lbl">WhatsApp</p>
+              <p class="contact-val">Chat with Us</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="160">
+          <a href="mailto:tourifyholidays@gmail.com" class="contact-inner">
+            <div class="contact-ico"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="contact-lbl">Email</p>
+              <p class="contact-val">tourifyholidays@gmail.com</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="contact-inner" style="cursor:default">
+            <div class="contact-ico"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="contact-lbl">Location</p>
+              <p class="contact-val">Manjalpur, Vadodara</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inquiry Form -->
+      <div class="contact-form-wrap" data-aos="fade-up" data-aos-delay="80">
+        <div class="cf-header">
+          <h3>Send Us a Message</h3>
+          <p>Fill in the form below and we'll connect with you on WhatsApp instantly.</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="cf-row">
+            <div class="cf-field">
+              <label for="cfName">Full Name</label>
+              <input type="text" id="cfName" placeholder="Your full name" autocomplete="name" />
+            </div>
+            <div class="cf-field">
+              <label for="cfPhone">Phone Number</label>
+              <input type="tel" id="cfPhone" placeholder="+91 XXXXX XXXXX" autocomplete="tel" />
+            </div>
+          </div>
+          <div class="cf-field">
+            <label for="cfDest">Destination / Service Interested In</label>
+            <select id="cfDest">
+              <option value="">— Select package or service —</option>
+              <optgroup label="Travel Packages">
+                <option>Vietnam Package (6N/7D)</option>
+                <option>Thailand Package (5N/6D)</option>
+                <option>Singapore Package (4N/5D)</option>
+                <option>Kerala Package (5N/6D)</option>
+                <option>Azerbaijan Package (6N/7D)</option>
+                <option>Kedarnath Package (4N/5D)</option>
+                <option>China Business Trip</option>
+              </optgroup>
+              <optgroup label="Visa Services">
+                <option>USA Visa (B1/B2)</option>
+                <option>Tourist Visa</option>
+                <option>Business Visa</option>
+                <option>Visa Slot Booking</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="cf-field">
+            <label for="cfMsg">Message (Optional)</label>
+            <textarea id="cfMsg" placeholder="Tell us your travel dates, group size, or any special requirements..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold cf-submit">
+            <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
+          </button>
+        </form>
+      </div>
+
+      <div class="map-row" data-aos="fade-up" data-aos-delay="160">
+        <a href="https://maps.google.com/?q=Manjalpur,Vadodara"
+           target="_blank" rel="noopener"
+           class="btn btn-outline">
+          <i class="fa-solid fa-map-location-dot"></i> View on Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FOOTER
+  ==================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo.jpeg" alt="Tourify Holidays" class="footer-logo-img" />
+          <p class="footer-tagline">Explore the World with Confidence.<br />Premium travel & visa experts you can trust.</p>
+          <div class="footer-socials">
+            <a href="https://wa.me/917203019414" target="_blank" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#visa">Visa Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Destinations</h5>
+          <ul>
+            <li><a href="#">Vietnam</a></li>
+            <li><a href="#">Thailand</a></li>
+            <li><a href="#">Singapore</a></li>
+            <li><a href="#">Kerala</a></li>
+            <li><a href="#">Azerbaijan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <div class="footer-contact-list">
+            <p><i class="fa-solid fa-phone"></i>
+              <a href="tel:+917203019414">+91 7203019414</a>
+            </p>
+            <p><i class="fa-solid fa-location-dot"></i> Manjalpur, Vadodara</p>
+            <p><i class="fa-solid fa-envelope"></i>
+              <a href="mailto:tourifyholidays@gmail.com">tourifyholidays@gmail.com</a>
+            </p>
+            <p><i class="fa-brands fa-whatsapp"></i>
+              <a href="https://wa.me/917203019414" target="_blank">WhatsApp Us</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Tourify Holidays. All rights reserved.</p>
+        <p>Crafted with <i class="fa-solid fa-heart" style="color:#d4af37"></i> for unforgettable journeys</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================
+       FLOATING WHATSAPP
+  ==================================================== -->
+  <a
+    href="https://wa.me/917203019414?text=Hello%20Tourify%20Holidays,%20I%20want%20to%20enquire%20about%20travel%20packages"
+    class="wa-fab"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat on WhatsApp"
+    id="waFab"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-fab-txt">Chat with us</span>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
